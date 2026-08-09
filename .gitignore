@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+env/
+venv/
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+.vscode/
+.idea/
+build/
+dist/
+*.egg-info/
